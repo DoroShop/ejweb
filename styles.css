@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6fb;
+}
+
+/* Main Card */
+.card {
+    display: flex;
+    width: 600px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Left Side (Image) */
+.left {
+    width: 40%;
+    background: #6c63ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+}
+
+/* Right Side */
+.right {
+    width: 60%;
+    padding: 25px;
+}
+
+.right h2 {
+    font-size: 22px;
+    color: #333;
+}
+
+.section {
+    color: #6c63ff;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+/* Divider */
+.divider {
+    height: 2px;
+    width: 40px;
+    background: #6c63ff;
+    margin: 10px 0 15px;
+}
+
+/* Details */
+.details p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #555;
+}
+
+.details span {
+    font-weight: 600;
+    color: #333;
+}
+
+/* Button */
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    background: #6c63ff;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #574bff;
+}
